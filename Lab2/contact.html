@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+</head>
+<body>
+    <h1>Formulaire de contact</h1>
+    <form id="contact-form">
+        <label for="name">Nom :</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email :</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="message">Message :</label><br>
+        <textarea id="message" name="message"></textarea><br><br>
+
+        <input type="submit" id="submit-button" value="Envoyer">
+    </form>
+
+    <div id="contact_reply" style="margin-top:20px;color:green;display:none;">
+        Merci pour votre message !
+    </div>
+
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            const replyDiv = document.getElementById('contact_reply');
+
+            if (!name || !email.includes('@') || !message) {
+                alert("Veuillez remplir correctement tous les champs.");
+                return;
+            }
+
+            replyDiv.style.display = "block";
+        });
+    </script>
+</body>
+</html>

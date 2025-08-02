@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.5 on win32)" generated="2025-08-02T06:44:59.950606" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Looma App" source="E:\Examen_Qa_Test\Lab4\tests\test_looma_app.robot">
+<kw name="Lancer l'application" owner="keywords" type="SETUP">
+<kw name="Open Application" owner="AppiumLibrary">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-08-02T06:45:00.572740" level="FAIL">No application is open</msg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="FAIL" start="2025-08-02T06:45:00.572390" elapsed="0.010093">No application is open</status>
+</kw>
+<msg time="2025-08-02T06:45:00.585421" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2025-08-02T06:45:00.586425" level="FAIL">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+</msg>
+<arg>${REMOTE_URL}</arg>
+<arg>platformName=${PLATFORM}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>app=${APP_PATH}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<doc>Opens a new application to given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.1/cli/args/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | no     | alias             |
+| strict_ssl          | No     | allows you to send commands to an invalid certificate host like a self-signed one. |</doc>
+<status status="FAIL" start="2025-08-02T06:45:00.450705" elapsed="0.140421">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+</status>
+</kw>
+<kw name="Set Appium Timeout" owner="AppiumLibrary">
+<arg>${TIMEOUT}</arg>
+<doc>Sets the timeout in seconds used by various keywords.</doc>
+<status status="NOT RUN" start="2025-08-02T06:45:00.591554" elapsed="0.000061"/>
+</kw>
+<status status="FAIL" start="2025-08-02T06:45:00.450008" elapsed="0.141896">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+</status>
+</kw>
+<test id="s1-t1" name="Connexion valide" line="9">
+<status status="FAIL" start="2025-08-02T06:45:00.592125" elapsed="0.000881">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+</status>
+</test>
+<test id="s1-t2" name="Création et affichage d’un produit" line="13">
+<status status="FAIL" start="2025-08-02T06:45:00.595735" elapsed="0.001315">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+</status>
+</test>
+<kw name="Fermer l'application" owner="keywords" type="TEARDOWN">
+<kw name="Close Application" owner="AppiumLibrary">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-08-02T06:45:00.601992" level="FAIL">No application is open</msg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="FAIL" start="2025-08-02T06:45:00.601521" elapsed="0.004255">No application is open</status>
+</kw>
+<msg time="2025-08-02T06:45:00.609165" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2025-08-02T06:45:00.610004" level="FAIL">No application is open</msg>
+<doc>Closes the current application and also close webdriver session.</doc>
+<status status="FAIL" start="2025-08-02T06:45:00.601064" elapsed="0.011099">No application is open</status>
+</kw>
+<status status="FAIL" start="2025-08-02T06:45:00.600526" elapsed="0.011974">No application is open</status>
+</kw>
+<status status="FAIL" start="2025-08-02T06:44:59.952635" elapsed="0.660011">Suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource
+
+
+Also suite teardown failed:
+No application is open</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test Looma App" id="s1" pass="0" fail="2" skip="0">Test Looma App</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-08-02T06:45:00.585421" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg time="2025-08-02T06:45:00.609165" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+</errors>
+</robot>

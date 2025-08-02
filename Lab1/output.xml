@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.5 on win32)" generated="2025-08-01T02:11:45.050908" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Delete" source="E:\Examen_Qa_Test\Lab1\tests\test_delete.robot">
+<test id="s1-t1" name="Delete Product OK - Existing Product" line="6">
+<kw name="Connect to MongoDB" owner="db_keywords">
+<kw name="Connect To Mongo" owner="Mongo">
+<arg>${MONGO_URI}</arg>
+<arg>${DB_NAME}</arg>
+<doc>Connect to MongoDB with URI and Database Name</doc>
+<status status="PASS" start="2025-08-01T02:11:45.336053" elapsed="0.419514"/>
+</kw>
+<status status="PASS" start="2025-08-01T02:11:45.335620" elapsed="0.420209"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-08-01T02:11:45.757992" level="INFO">${query} = {'title': 'Test Jacket'}</msg>
+<var>${query}</var>
+<arg>title=Test Jacket</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-08-01T02:11:45.757357" elapsed="0.000741"/>
+</kw>
+<kw name="Delete Document From Collection" owner="Mongo">
+<msg time="2025-08-01T02:11:47.875414" level="INFO">${delete_count} = 1</msg>
+<var>${delete_count}</var>
+<arg>${COLLECTION}</arg>
+<arg>${query}</arg>
+<doc>Delete document(s) matching query</doc>
+<status status="PASS" start="2025-08-01T02:11:45.758549" elapsed="2.116941"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2025-08-01T02:11:47.876356" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${delete_count}</arg>
+<arg>1</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2025-08-01T02:11:47.875980" elapsed="0.000495"/>
+</kw>
+<kw name="Disconnect From MongoDB" owner="db_keywords">
+<kw name="Disconnect From Mongo" owner="Mongo">
+<doc>Disconnect from MongoDB</doc>
+<status status="PASS" start="2025-08-01T02:11:47.877282" elapsed="0.206682"/>
+</kw>
+<status status="PASS" start="2025-08-01T02:11:47.876948" elapsed="0.207184"/>
+</kw>
+<status status="PASS" start="2025-08-01T02:11:45.334536" elapsed="2.750020"/>
+</test>
+<test id="s1-t2" name="Delete Product KO - Nonexistent Product" line="13">
+<kw name="Connect to MongoDB" owner="db_keywords">
+<kw name="Connect To Mongo" owner="Mongo">
+<arg>${MONGO_URI}</arg>
+<arg>${DB_NAME}</arg>
+<doc>Connect to MongoDB with URI and Database Name</doc>
+<status status="PASS" start="2025-08-01T02:11:48.086892" elapsed="0.067732"/>
+</kw>
+<status status="PASS" start="2025-08-01T02:11:48.086625" elapsed="0.068151"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2025-08-01T02:11:48.155692" level="INFO">${query} = {'title': 'ProductThatDoesNotExist'}</msg>
+<var>${query}</var>
+<arg>title=ProductThatDoesNotExist</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2025-08-01T02:11:48.155353" elapsed="0.000377"/>
+</kw>
+<kw name="Delete Document From Collection" owner="Mongo">
+<msg time="2025-08-01T02:11:50.103872" level="INFO">${delete_count} = 0</msg>
+<var>${delete_count}</var>
+<arg>${COLLECTION}</arg>
+<arg>${query}</arg>
+<doc>Delete document(s) matching query</doc>
+<status status="PASS" start="2025-08-01T02:11:48.156181" elapsed="1.947751"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2025-08-01T02:11:50.104812" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${delete_count}</arg>
+<arg>0</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2025-08-01T02:11:50.104431" elapsed="0.000484"/>
+</kw>
+<kw name="Disconnect From MongoDB" owner="db_keywords">
+<kw name="Disconnect From Mongo" owner="Mongo">
+<doc>Disconnect from MongoDB</doc>
+<status status="PASS" start="2025-08-01T02:11:50.105593" elapsed="0.207929"/>
+</kw>
+<status status="PASS" start="2025-08-01T02:11:50.105340" elapsed="0.208304"/>
+</kw>
+<status status="PASS" start="2025-08-01T02:11:48.085883" elapsed="2.228437"/>
+</test>
+<status status="PASS" start="2025-08-01T02:11:45.053174" elapsed="5.262855"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test Delete" id="s1" pass="2" fail="0" skip="0">Test Delete</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

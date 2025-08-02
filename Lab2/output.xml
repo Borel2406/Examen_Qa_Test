@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2.2 (Python 3.13.5 on win32)" generated="2025-08-01T15:22:55.300701" rpa="false" schemaversion="5">
+<suite id="s1" name="Test Ui Customer Service" source="E:\Examen_Qa_Test\Lab2\tests\test_ui_customer_service.robot">
+<test id="s1-t1" name="Envoi avec champs valides" line="7">
+<kw name="Ouvrir la page du formulaire" owner="ui_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-01T15:22:55.667392" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/index.html'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-01T15:22:55.667097" elapsed="6.595925"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-01T15:23:02.263361" elapsed="0.034725"/>
+</kw>
+<status status="PASS" start="2025-08-01T15:22:55.666150" elapsed="6.632249"/>
+</kw>
+<kw name="Remplir formulaire contact" owner="ui_keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-01T15:23:02.300326" level="INFO">Typing text 'Alice Dupont' into text field 'name=contact_name'.</msg>
+<msg time="2025-08-01T15:23:02.466236" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-41.png"&gt;&lt;img src="selenium-screenshot-41.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-01T15:23:02.466510" level="FAIL">Element with locator 'name=contact_name' not found.</msg>
+<arg>name=contact_name</arg>
+<arg>${nom}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-08-01T15:23:02.299860" elapsed="0.249375">Element with locator 'name=contact_name' not found.</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>name=contact_email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:02.549475" elapsed="0.000047"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>name=contact_message</arg>
+<arg>${message}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:02.549652" elapsed="0.000035"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id=submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:02.549801" elapsed="0.000091"/>
+</kw>
+<arg>Alice Dupont</arg>
+<arg>alice@example.com</arg>
+<arg>Ceci est un message test.</arg>
+<status status="FAIL" start="2025-08-01T15:23:02.299314" elapsed="0.250732">Element with locator 'name=contact_name' not found.</status>
+</kw>
+<kw name="Vérifier confirmation" owner="ui_keywords">
+<status status="NOT RUN" start="2025-08-01T15:23:02.550562" elapsed="0.000091"/>
+</kw>
+<kw name="Fermer le navigateur" owner="ui_keywords">
+<status status="NOT RUN" start="2025-08-01T15:23:02.551072" elapsed="0.000045"/>
+</kw>
+<status status="FAIL" start="2025-08-01T15:22:55.664806" elapsed="6.886676">Element with locator 'name=contact_name' not found.</status>
+</test>
+<test id="s1-t2" name="Erreur - Nom vide" line="13">
+<kw name="Ouvrir la page du formulaire" owner="ui_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-01T15:23:02.553414" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/index.html'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-01T15:23:02.553204" elapsed="2.738991"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-01T15:23:05.292578" elapsed="0.834699"/>
+</kw>
+<status status="PASS" start="2025-08-01T15:23:02.552896" elapsed="3.574914"/>
+</kw>
+<kw name="Remplir formulaire contact" owner="ui_keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-01T15:23:06.130182" level="INFO">Typing text '' into text field 'name=contact_name'.</msg>
+<msg time="2025-08-01T15:23:06.344494" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-42.png"&gt;&lt;img src="selenium-screenshot-42.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-01T15:23:06.344736" level="FAIL">Element with locator 'name=contact_name' not found.</msg>
+<arg>name=contact_name</arg>
+<arg>${nom}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-08-01T15:23:06.129797" elapsed="0.217779">Element with locator 'name=contact_name' not found.</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>name=contact_email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:06.347902" elapsed="0.000068"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>name=contact_message</arg>
+<arg>${message}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:06.348204" elapsed="0.000061"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id=submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:06.348479" elapsed="0.000059"/>
+</kw>
+<arg>${EMPTY}</arg>
+<arg>test@example.com</arg>
+<arg>Test message</arg>
+<status status="FAIL" start="2025-08-01T15:23:06.128784" elapsed="0.219998">Element with locator 'name=contact_name' not found.</status>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Please enter your name</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:06.376955" elapsed="0.000091"/>
+</kw>
+<kw name="Fermer le navigateur" owner="ui_keywords">
+<status status="NOT RUN" start="2025-08-01T15:23:06.385080" elapsed="0.000102"/>
+</kw>
+<status status="FAIL" start="2025-08-01T15:23:02.552357" elapsed="3.906865">Element with locator 'name=contact_name' not found.</status>
+</test>
+<test id="s1-t3" name="Erreur - Email invalide" line="19">
+<kw name="Ouvrir la page du formulaire" owner="ui_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-01T15:23:06.602923" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/index.html'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-01T15:23:06.602658" elapsed="4.827126"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-01T15:23:11.430117" elapsed="0.065609"/>
+</kw>
+<status status="PASS" start="2025-08-01T15:23:06.602154" elapsed="4.893832"/>
+</kw>
+<kw name="Remplir formulaire contact" owner="ui_keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-01T15:23:11.500994" level="INFO">Typing text 'Jean' into text field 'name=contact_name'.</msg>
+<msg time="2025-08-01T15:23:11.742320" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-43.png"&gt;&lt;img src="selenium-screenshot-43.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-01T15:23:11.742617" level="FAIL">Element with locator 'name=contact_name' not found.</msg>
+<arg>name=contact_name</arg>
+<arg>${nom}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-08-01T15:23:11.500592" elapsed="0.244956">Element with locator 'name=contact_name' not found.</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>name=contact_email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:11.746216" elapsed="0.000486"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>name=contact_message</arg>
+<arg>${message}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:11.746990" elapsed="0.000067"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id=submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:11.747203" elapsed="0.000041"/>
+</kw>
+<arg>Jean</arg>
+<arg>invalide-email</arg>
+<arg>Message test</arg>
+<status status="FAIL" start="2025-08-01T15:23:11.499912" elapsed="0.247491">Element with locator 'name=contact_name' not found.</status>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Please enter a valid email address</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:11.747836" elapsed="0.000087"/>
+</kw>
+<kw name="Fermer le navigateur" owner="ui_keywords">
+<status status="NOT RUN" start="2025-08-01T15:23:11.748316" elapsed="0.000052"/>
+</kw>
+<status status="FAIL" start="2025-08-01T15:23:06.600786" elapsed="5.147911">Element with locator 'name=contact_name' not found.</status>
+</test>
+<test id="s1-t4" name="Erreur - Message vide" line="25">
+<kw name="Ouvrir la page du formulaire" owner="ui_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-01T15:23:11.750980" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/index.html'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-01T15:23:11.750745" elapsed="6.100195"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-01T15:23:17.851173" elapsed="0.047054"/>
+</kw>
+<status status="PASS" start="2025-08-01T15:23:11.750429" elapsed="6.147927"/>
+</kw>
+<kw name="Remplir formulaire contact" owner="ui_keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-01T15:23:17.900027" level="INFO">Typing text 'Bob' into text field 'name=contact_name'.</msg>
+<msg time="2025-08-01T15:23:18.107219" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-44.png"&gt;&lt;img src="selenium-screenshot-44.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-01T15:23:18.107480" level="FAIL">Element with locator 'name=contact_name' not found.</msg>
+<arg>name=contact_name</arg>
+<arg>${nom}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-08-01T15:23:17.899753" elapsed="0.210870">Element with locator 'name=contact_name' not found.</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>name=contact_email</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:18.110974" elapsed="0.000081"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>name=contact_message</arg>
+<arg>${message}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:18.111298" elapsed="0.000061"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>id=submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:18.111580" elapsed="0.000062"/>
+</kw>
+<arg>Bob</arg>
+<arg>bob@example.com</arg>
+<arg>${EMPTY}</arg>
+<status status="FAIL" start="2025-08-01T15:23:17.898874" elapsed="0.213071">Element with locator 'name=contact_name' not found.</status>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Please enter a message</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2025-08-01T15:23:18.112520" elapsed="0.000084"/>
+</kw>
+<kw name="Fermer le navigateur" owner="ui_keywords">
+<status status="NOT RUN" start="2025-08-01T15:23:18.113132" elapsed="0.000079"/>
+</kw>
+<status status="FAIL" start="2025-08-01T15:23:11.749910" elapsed="6.363832">Element with locator 'name=contact_name' not found.</status>
+</test>
+<status status="FAIL" start="2025-08-01T15:22:55.302662" elapsed="22.812727"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="4" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test Ui Customer Service" id="s1" pass="0" fail="4" skip="0">Test Ui Customer Service</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
